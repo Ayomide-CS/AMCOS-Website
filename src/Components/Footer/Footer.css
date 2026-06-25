@@ -1,0 +1,175 @@
+.footers {
+  background: #00162f; 
+  color: #fff;
+  padding: 60px 8% 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-brand,
+.useful {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-brand img {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  color: #d1d5db;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  max-width: 280px;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.social-links li {
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.social-links li:hover {
+  background: #f8d928;
+  color: #00162f;
+  transform: translateY(-4px);
+}
+
+.social-links svg {
+  font-size: 18px;
+}
+
+.useful h3 {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  color: #fff;
+  position: relative;
+}
+
+.useful h3::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #f8d928;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+}
+
+.useful ul {
+  list-style: none;
+  padding: 0;
+}
+
+.useful ul li {
+  margin-bottom: 12px;
+  color: #d1d5db;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.useful ul li:hover {
+  color: #f8d928;
+  padding-left: 5px;
+}
+
+.copyrights {
+  width: 100%;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin-top: 30px;
+  padding-top: 20px;
+}
+
+.copyrights p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* =======================
+   LARGE SCREENS
+======================= */
+@media (min-width: 1200px) {
+  .footers {
+    gap: 60px;
+  }
+}
+
+/* =======================
+   TABLETS
+======================= */
+@media (max-width: 992px) {
+  .footers {
+    gap: 30px;
+  }
+
+  .footer-brand,
+  .useful {
+    min-width: 280px;
+  }
+}
+
+/* =======================
+   MOBILE
+======================= */
+@media (max-width: 768px) {
+  .footers {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px 20px;
+  }
+
+  .footer-brand p {
+    max-width: 100%;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .useful h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .useful ul li:hover {
+    padding-left: 0;
+  }
+}
+
+/* =======================
+   SMALL PHONES
+======================= */
+@media (max-width: 480px) {
+  .footer-brand img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .useful h3 {
+    font-size: 1.1rem;
+  }
+
+  .copyrights p {
+    font-size: 0.85rem;
+  }
+}

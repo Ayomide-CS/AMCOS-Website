@@ -1,0 +1,85 @@
+.executives {
+  padding: 80px 8%;
+  background: #f8fafc;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  border-radius: 15px;
+}
+
+.executive {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.executive:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.executive img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.executive:hover img {
+  transform: scale(1.08);
+}
+
+/* Overlay Effect */
+.executive::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 42, 0.8),
+    transparent
+  );
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.executive:hover::after {
+  opacity: 1;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .executives {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .executive img {
+    height: 320px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .executives {
+    grid-template-columns: 1fr;
+    padding: 60px 5%;
+  }
+
+  .executive img {
+    height: 300px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .executive img {
+    height: 260px;
+  }
+}
